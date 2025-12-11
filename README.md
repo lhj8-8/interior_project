@@ -1,63 +1,12 @@
-README.md 작성법 예시
-
-1. 프로젝트 이름 (Project Title)
-- interior website
-
-2. 개요 (Overview)
-- 프로젝트의 목적 설명
-
-3. 기술 스택 (Tech Stack)
-- Python 3.12
-- Flask
-- SQLite3
-- HTML / CSS / JavaScript
-- Bootstrap 5
-
-4. 디렉토리 구조 (Directory Structure)
-project-name/
-├── app.py
-├── requirements.txt
-├── static/
-│   ├── css/
-│   ├── js/
-│   └── images/
-├── templates/
-└── README.md
-
-5. 설치 및 실행 방법 (Installation & Run)
-- bash
-
-- git clone https://github.com/Sprout2025/interior-project
-
-가상환경 생성 및 활성화
-- python -m venv venv
-- source venv/bin/activate
-window : venv\Scripts\activate
-
-패키지 설치
-pip install -r requirements.txt
-
-서버 실행
-flask run
-
-6. 주요 기능 (Features)
-	•	회원가입 / 로그인
-	•	상품 조회 및 장바구니
-	•	관리자 페이지
-	•	DB 마이그레이션 자동화
-
-7. 데이터베이스 구조
-
-8. 개발자 정보 (Contributors)
-김장유 (Lead Designer & Developer)
-송정민 (Lead Designer & Developer)
-이혜지 (Lead Designer & Developer)
-진성희 (Lead Designer & Developer)
-
-9. 업데이트 로그
-v1.0.0 - 기본 Flask 라우팅 및 로그인 기능 구현
-
-v1.1.0 - Bootstrap UI 개선 및 DB 마이그레이션 추가
-
-10. 라이센스
-- MIT License © 2025 Sprout Team
+<img width="916" height="515" alt="1" src="https://github.com/user-attachments/assets/006abfe9-7b45-4956-bf9f-6cc7572c2638" />
+<img width="915" height="513" alt="2" src="https://github.com/user-attachments/assets/39fc2c56-1f07-4aba-9ae1-74767e9cec75" />
+<img width="917" height="512" alt="3" src="https://github.com/user-attachments/assets/aa9766d5-2e2e-4d21-9c3e-4bca9c8cc8db" />
+<img width="915" height="525" alt="4" src="https://github.com/user-attachments/assets/66a6c62a-a2d4-46d2-9030-55d2dd70e32c" />
+<img width="917" height="528" alt="5" src="https://github.com/user-attachments/assets/6ef7cfea-b724-4bbf-b325-b798c65c782e" />
+<img width="913" height="530" alt="6" src="https://github.com/user-attachments/assets/bb5f2c56-13de-451b-8315-a6193a4334aa" />
+<img width="917" height="518" alt="7" src="https://github.com/user-attachments/assets/e9496eeb-087f-45c0-8df4-ddc4053dfb03" />
+<img width="916" height="512" alt="8" src="https://github.com/user-attachments/assets/0928ceb1-17d6-4c4d-8b8c-d1f8bba3c947" />
+<img width="916" height="512" alt="9" src="https://github.com/user-attachments/assets/0111f6d4-32b6-4c88-87ab-086bc962c772" />
+<img width="916" height="513" alt="10" src="https://github.com/user-attachments/assets/a19fceac-e26f-4da6-8561-3746782ab6f5" />
+<img width="912" height="512" alt="11" src="https://github.com/user-attachments/assets/94d8cdb2-ac72-43d7-a22a-5c4fb43a9166" />
+<img width="915" height="515" alt="12" src="https://github.com/user-attachments/assets/6ab05383-994c-4b27-94ea-864868dfe7e0" />
